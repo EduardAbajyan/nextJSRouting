@@ -1,0 +1,43 @@
+.navBar {
+  background-color: #333;
+  overflow: hidden;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #ccc;
+  width: 100%;
+}
+
+.navBar > .item {
+  margin-right: "1rem";
+  color: #b0b0b0;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: bold;
+  border-right: 1px solid #ccc;
+}
+  .item {
+    margin-right: 1rem;
+    color: #b0b0b0;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: bold;
+    border-right: 1px solid #ccc;
+    transition: all 0.2s ease;
+  }
+
+  .item:hover {
+    background-color: #444;
+  }
+
+  .item:hover button {
+    color: #fff;
+  }
+
+  .active {
+    background-color: #111;
+  }
+
+  .active button {
+    color: #fff;
+  }
